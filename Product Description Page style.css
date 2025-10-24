@@ -1,0 +1,236 @@
+/* General Body and Container Styling */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #000;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Common Header and Logo Styling */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    position: relative;
+}
+
+.menu-icon {
+    font-size: 2em;
+    cursor: pointer;
+}
+
+.logo-top {
+    font-size: 2em;
+    font-weight: 400;
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgba(255, 255, 255, 0.7);
+    letter-spacing: 5px;
+}
+
+/* Product Page Specifics */
+.product-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.product-image-main {
+    width: 100%;
+    height: 500px;
+    background-color: #333;
+    margin: 50px 0 20px;
+    border-radius: 12px;
+}
+
+.image-previews {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.preview-item {
+    width: 80px;
+    height: 80px;
+    background-color: #333;
+    border-radius: 8px;
+    border: 1px solid #444;
+}
+
+.product-name, .aftercare-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3em;
+    font-weight: normal;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.product-subtitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2em;
+    color: #bbb;
+    margin-bottom: 20px;
+}
+
+.product-description {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+.price-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5em;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.color-options {
+    display: flex;
+    gap: 10px;
+}
+
+.color-swatch {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    border: 1px solid #444;
+    cursor: pointer;
+}
+
+.color-swatch.gold { background-color: #a67c00; }
+.color-swatch.yellow { background-color: #f7d264; }
+.color-swatch.grey { background-color: #6c757d; }
+
+
+/* Floating Buttons */
+.floating-buttons {
+    position: absolute;
+    top: 50px;
+    right: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.enquire-button, .add-to-cart-button {
+    padding: 12px 25px;
+    background-color: #222;
+    color: #fff;
+    border: 1px solid #444;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+}
+
+.enquire-button:hover, .add-to-cart-button:hover {
+    background-color: #444;
+}
+
+/* Sections for specs and render */
+.details-section {
+    position: relative;
+    padding-top: 50px;
+}
+
+.specifications {
+    max-width: 600px;
+    margin: 0 auto 50px;
+}
+
+.specifications h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2em;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.specifications ul {
+    list-style-type: '• ';
+    padding: 0;
+    margin: 0;
+    color: #ccc;
+    line-height: 1.8;
+}
+
+.render-section {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.render-box {
+    width: 400px;
+    height: 400px;
+    background-color: #333;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+    font-size: 1.1em;
+}
+
+/* Aftercare and Service Section */
+.aftercare-section {
+    max-width: 600px;
+    margin: 0 auto 80px;
+}
+
+.aftercare-content p, .aftercare-content ul {
+    line-height: 1.6;
+    color: #ccc;
+}
+
+.aftercare-content ul {
+    list-style-type: '• ';
+}
+
+/* Bottom Information */
+.bottom-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    border-top: 1px solid #333;
+    padding-top: 40px;
+    margin-top: 40px;
+}
+
+.info-block {
+    flex: 1;
+    color: #ccc;
+}
+
+.info-block h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2em;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+    .floating-buttons {
+        position: static;
+        display: flex;
+        justify-content: center;
+        margin-bottom: 30px;
+    }
+    .product-name {
+        font-size: 2em;
+    }
+    .bottom-info {
+        flex-direction: column;
+    }
+}
