@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Yellow Square Animation</title>
+  <link rel="stylesheet" href="ss.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+</head>
+<body>
+  <h2>Click the square to animate!</h2>
+  <div id="yellowSquare"></div>
+  <script>
+    // Wait for DOM to be fully loaded
+    document.addEventListener('DOMContentLoaded', function() {
+      if (typeof anime === 'undefined') {
+        console.error('Anime.js is not loaded properly!');
+        return;
+      }
+
+      const square = document.getElementById('yellowSquare');
+      let movedRight = false;
+
+      square.addEventListener('click', function() {
+        console.log('Square clicked!');
+        anime({
+          targets: this,
+          translateX: movedRight ? 0 : 250,
+          backgroundColor: movedRight ? '#ffeb3b' : '#ffd700',
+          duration: 1000,
+          easing: 'easeInOutExpo'
+        });
+        movedRight = !movedRight;
+      });
+    });
+  </script>
+</body>
+</html>
